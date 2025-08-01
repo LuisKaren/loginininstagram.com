@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Instagram</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <style>
+    .instagram-font {
+      font-family: 'Pacifico', cursive;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 flex items-center justify-center min-h-screen">
+  <div class="flex flex-col items-center w-full max-w-md mx-4">
+    
+    <!-- LOGIN BOX -->
+    <div class="w-full border border-gray-300 bg-white px-10 py-8 mb-3">
+      <div class="flex flex-col items-center mb-6">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Logo Instagram" class="w-20 mb-2">
+        <span class="instagram-font text-4xl">Instagram</span>
+      </div>
+
+      <!-- FORM -->
+      <form class="space-y-3" onsubmit="event.preventDefault(); window.location.href='https://www.instagram.com';">
+        <input type="text" placeholder="Teléfono, usuario o correo electrónico" class="w-full px-3 py-2 border border-gray-300 bg-gray-100 rounded text-sm focus:outline-none focus:ring-1 focus:ring-gray-400" />
+        <input type="password" placeholder="Contraseña" class="w-full px-3 py-2 border border-gray-300 bg-gray-100 rounded text-sm focus:outline-none focus:ring-1 focus:ring-gray-400" />
+        <button type="submit" class="w-full bg-blue-500 text-white py-2 rounded font-semibold text-sm hover:bg-blue-600">Iniciar sesión</button>
+      </form>
+
+      <div class="flex items-center my-4">
+        <div class="flex-grow h-px bg-gray-300"></div>
+        <span class="mx-3 text-gray-500 text-sm font-medium">O</span>
+        <div class="flex-grow h-px bg-gray-300"></div>
+      </div>
+
+      <div class="text-center mb-3">
+        <a href="#" class="text-blue-900 text-sm font-semibold flex items-center justify-center gap-2">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook" class="w-4 h-4">
+          Iniciar sesión con Facebook
+        </a>
+      </div>
+
+      <div class="text-center">
+        <a href="#" class="text-xs text-blue-500">¿Has olvidado la contraseña?</a>
+      </div>
+    </div>
+
+    <!-- REGISTRO BOX -->
+    <div class="w-full border border-gray-300 bg-white text-center py-4">
+      <span class="text-sm">¿No tienes una cuenta?
+        <a href="#" class="text-blue-500 font-semibold">Regístrate</a>
+      </span>
+    </div>
+
+    <!-- DESCARGAS -->
+    <div class="text-center mt-4">
+      <p class="text-sm mb-2">Descarga la aplicación.</p>
+      <div class="flex justify-center gap-2">
+        <a href="https://apps.apple.com/app/instagram/id389801252" target="_blank" rel="noopener noreferrer">
+          <img src="https://linkmaker.itunes.apple.com/assets/shared/badges/es-es/appstore-lrg.svg" alt="App Store" class="h-10">
+        </a>
+        <a href="https://apps.microsoft.com/store/detail/instagram/9NBLGGH5L9XT" target="_blank" rel="noopener noreferrer">
+          <img src="https://developer.microsoft.com/en-us/store/badges/images/Spanish_get-it-from-MS.png" alt="Microsoft Store" class="h-10">
+        </a>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
